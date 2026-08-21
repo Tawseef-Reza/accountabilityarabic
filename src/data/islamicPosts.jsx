@@ -659,7 +659,7 @@ const islamicPosts = [
 				<u>Quick List</u>
 				<ul>
 					<li>Minutes Spent: at least 30</li>
-					<li>Minutes gotten through: 28</li>
+					<li>Minutes gotten through: 28 (finished)</li>
 					<li>Topics covered (not comprehensive): Different Prayers, Ablution</li>
 				</ul>
 
@@ -703,7 +703,7 @@ const islamicPosts = [
 				<u>Quick List</u>
 				<ul>
 					<li>Minutes Spent: at least 30</li>
-					<li>Minutes gotten through: 34</li>
+					<li>Minutes gotten through: 34 (finished)</li>
 					<li>Topics covered (not comprehensive): Obligations of Ablution, Nullifiers of Ablution</li>
 				</ul>
 
@@ -852,7 +852,7 @@ const islamicPosts = [
 				<u>Quick List</u>
 				<ul>
 					<li>Minutes Spent: at least 60</li>
-					<li>Minutes gotten through: 18</li>
+					<li>Minutes gotten through: 18 (finished)</li>
 					<li>Topics covered (not comprehensive): Hajj</li>
 				</ul>
 
@@ -897,12 +897,108 @@ const islamicPosts = [
 			</div>
 		,
     	date: 'July 31, 2026',
+	},
+	{
+		id: 25,
+		title: 'Lesson 11 Ustadh Abdul-Aziz Al-Haqqan | Durus al-Muhimmah',
+		description: '15 minutes left till finished',
+		content:
+			<div>
+				<h2>Lesson 11</h2>
+				<u>Quick List</u>
+				<ul>
+					<li>Minutes Spent: at least 30</li>
+					<li>Minutes gotten through: 32</li>
+					<li>Topics covered (not comprehensive): Etiquettes, Serious Sins, Competitions</li>
+				</ul>
+
+				<h3>Etiquettes</h3>
+				<p>
+					This part of the lesson was about various Islamic etiquettes, including within eating and drinking, when moving in and out of 
+					the masjid and the house and more.
+				</p>
+				<h3>Serious Sins</h3>
+				Seven destructive sins:
+				<ol>
+					<li>Shirk</li>
+					<li>Magic</li>
+					<li>Killing an innocent soul without reason</li>
+					<li>Interest</li>
+					<li>Wrongfully consuming wealth of an orphan</li>
+					<li>Running away from the battlefield</li>
+					<li>Accusing chaste believing women</li>
+				</ol>
+				These are not the only serious sins, and others were mentioned after these seven including gheebah and gossip.
+				<h3>Competitions</h3>
+				<p>
+					In general competitions without compensation are allowed and with compensation are not allowed. The exceptions to this are horse racing, 
+					camel racing, and archery, which are always allowed regardless of having a prize. Games with dice, chess, and those that are similar are
+					on the opposite side as they are always prohibited.
+				</p>
+				<h3>Part of Lesson 18 involving the dead</h3>
+				<p>This lesson involves everything to do with a dead muslim, and so far 3 points were covered: reminding the dying person to say laa ilaaha
+					illa Allah, to close the eyes and tighten the beard after death, and to wash the body unless it is a martyr who died in the battlefield.
+				</p>
+				</div>
+		,
+    	date: 'August 1, 2026',
+	},
+	{
+		id: 26,
+		title: 'Lesson 11 Ustadh Abdul-Aziz Al-Haqqan | Durus al-Muhimmah',
+		description: 'Finished lesson 11 and the series',
+		content:
+			<div>
+				<h2>Lesson 11</h2>
+				<u>Quick List</u>
+				<ul>
+					<li>Minutes Spent: around 40</li>
+					<li>Minutes gotten through: 15</li>
+					<li>Topics covered (not comprehensive): Everything to do with the Dead in Islam</li>
+				</ul>
+
+				<h3>The Dead in Islam</h3>
+				<p>
+					The points about the dead person were covered today (after the first three from yesterday). Concepts that were covered included:  
+				</p>
+				<ul>
+					<li>Washing the body in detail</li>
+					<li>Shrouding the dead</li>
+					<li>Order of who should be washing the dead, leading hte prayer, and burying</li>
+					<li>Salatul Janaazah</li>
+					<li>Details of burying</li>
+					<li>Visiting the dead (impermissible and permissible ways)</li>
+				</ul>
+			</div>
+		,
+    	date: 'August 2, 2026',
+	},
+	{
+		id: 27,
+		title: '1 - Introduction: The Importance of Tawhīd - Abū \'Aṭīyah Maḥmūd | Conditions of the Testimony of Faith',
+		description: 'Started Lesson 1',
+		content:
+			<div>
+				<h2>Lesson 1</h2>
+				<u>Quick List</u>
+				<ul>
+					<li>Minutes Spent: around 20</li>
+					<li>Minutes and Seconds Gotten Through: 7:40</li>
+					<li>Topics covered (not comprehensive): Tawhid</li>
+				</ul>
+
+				<h3>Tawhid</h3>
+				<p>
+					This was an introduction to the book which is meant to go things about Tawhid before going to each condition in the book. Some things 
+					I learnt so far included how the shahaadah is the first obligation, how these conditions are not something new and are compiled from what
+					is in the Quran and the Sunnah, and about the two grandsons of Muhammad ibn Abdul-Wahhab, who wrote explanations on Kitab at-Tawheed.
+				</p>
+			</div>
+		,
+    	date: 'August 6, 2026',
 	}
 
 
-	
-	
-	
 
 ]
 

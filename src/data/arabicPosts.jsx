@@ -239,7 +239,28 @@ const arabicPosts = [
 				</ul>
       </div>,
     date: 'July 31, 2026',
+  },
+  {
+    id: 18,
+    title: 'Arabic Vocab and Madinah Book',
+    description: 'Flashcards, Lesson 13 part A',
+    content:
+      <div>
+        <u>List</u>
+				<ul>
+					<li>Minutes Spent: at least 30</li>
+					<li>Flashcards: ✅ (new flashcards that I recently added I also started doing)</li>
+					<li>Madinah Book Progress: up to end of lesson 13 part a</li>
+				</ul>
+        <p>As I approach the end of madinah book lesson 13, I plan to start working on ta'beer level one as well (which is partly review since I 
+          did a lot of it before). I may also start using the actual videos from markaz al fawzaan again. 
+        </p>
+        <p>So I am basically following the markaz al fawzaan order to do different texts side by side rather than finishing one by one.</p>
+      </div>,
+    date: 'August 1, 2026',
   }
+
 ]
+
 
 export default arabicPosts
